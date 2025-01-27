@@ -9,6 +9,10 @@ dist/
 .env.*
 !.env.example
 
+# Test Data
+node_examples/
+extracted_data/
+
 # IDE files
 .vscode/
 .idea/
